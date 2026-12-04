@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pydefender-toolkit"
+version = "0.2.0"
+description = "Defensive security utilities for local and authorized environments"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Pablo Sousa Ribeiro"}]
+dependencies = []
+
+[project.scripts]
+pydefender = "pydefender.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pydefender*"]
